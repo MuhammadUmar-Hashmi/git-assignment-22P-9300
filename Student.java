@@ -20,4 +20,18 @@ public class Student {
         }
         return total / marks.length;
     }
+
+    public String grade() {
+        double studentAverage = average();
+        if (studentAverage >= 80) {
+            return "A";
+        }
+        if (studentAverage >= 70) {
+            return "B";
+        }
+        if (studentAverage >= 60) {
+            return "C";
+        }
+        return "F";
+    }
 }
